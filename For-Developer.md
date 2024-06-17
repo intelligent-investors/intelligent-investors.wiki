@@ -7,3 +7,7 @@ Write test file with naming convention `ComponentName.test.js`
 ```
 npm test
 ```
+
+# Test Example
+
+Checkout commit 
