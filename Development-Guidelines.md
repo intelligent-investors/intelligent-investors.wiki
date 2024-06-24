@@ -1,4 +1,4 @@
-# For Developers
+Welcome to our development guidelines! This document provides an overview of the tech stacks and best practices for `JavaScript` and `Python` developers in our team. Whether you're working on front-end interfaces or back-end services, this guide will help you maintain consistency and quality across our projects.
 
 ## Javascript Developer
 
