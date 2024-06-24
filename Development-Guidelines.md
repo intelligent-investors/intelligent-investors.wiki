@@ -1,6 +1,8 @@
 Welcome to our development guidelines! This document provides an overview of the tech stacks and best practices for `JavaScript` and `Python` developers in our team. Whether you're working on front-end interfaces or back-end services, this guide will help you maintain consistency and quality across our projects.
 
-# Javascript Developer
+## JavaScript Development
+
+Master the essential tools and frameworks for building efficient, scalable, and modern JavaScript applications. Our guide covers everything from runtime environments to testing frameworks.
 
 ### Tech Stack
 
@@ -29,23 +31,68 @@ Welcome to our development guidelines! This document provides an overview of the
 * **Docusaurus:** An open-source documentation framework developed by Facebook that facilitates building, deploying, and maintaining documentation websites. It supports versioning, translations, and integrating custom React components, making it ideal for project documentation.
 
 
-# Testing
+### Testing
 
-### Write Test
+#### Write Test
 
 Write test file with naming convention `ComponentName.test.js`
 
-## Run Test
+#### Run Test
 
 ```
 npm test
 ```
 
-### Test Example
+#### Test Example
 
 Please take a look at this file https://github.com/intelligent-investors/intelligent-investors/blob/main/website/src/components/SampleComponent.test.js
 
-# Python Developer
+## Python Development
 
-* Coding Style
-  * Comment: Google Style
+Adopt best practices and coding standards for Python development to ensure clean, readable, and maintainable code. Learn about styling guidelines and efficient development techniques.
+
+### Coding Style
+
+Adopting a consistent coding style is crucial for creating clean, readable, and maintainable code. Here are key aspects to consider:
+
+#### Comments and docstrings
+
+Follow the [Google Style Guide](https://google.github.io/styleguide/pyguide.html) for comments and docstrings
+
+```python
+def fetch_smalltable_rows(
+    table_handle: smalltable.Table,
+    keys: Sequence[bytes | str],
+    require_all_keys: bool = False,
+) -> Mapping[bytes, tuple[str, ...]]:
+    """Fetches rows from a Smalltable.
+
+    Retrieves rows pertaining to the given keys from the Table instance
+    represented by table_handle.  String keys will be UTF-8 encoded.
+
+    Args:
+        table_handle: An open smalltable.Table instance.
+        keys: A sequence of strings representing the key of each table
+          row to fetch.  String keys will be UTF-8 encoded.
+        require_all_keys: If True only rows with values set for all keys will be
+          returned.
+
+    Returns:
+        A dict mapping keys to the corresponding table row data
+        fetched. Each row is represented as a tuple of strings. For
+        example:
+
+        {b'Serak': ('Rigel VII', 'Preparer'),
+         b'Zim': ('Irk', 'Invader'),
+         b'Lrrr': ('Omicron Persei 8', 'Emperor')}
+
+        Returned keys are always bytes.  If a key from the keys argument is
+        missing from the dictionary, then that row was not found in the
+        table (and require_all_keys must have been False).
+
+    Raises:
+        IOError: An error occurred accessing the smalltable.
+    """
+```
+
+
